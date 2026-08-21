@@ -1,3 +1,5 @@
+
+
 # Launch OP Stack L2 Chain
 
 [This project](https://ethglobal.com/showcase/opstack-deployer-kmrfx) won the 🚀 Optimism — 🥉 Best Superchain Dev Tools & Infra prize at the [ETHGlobal Superhack 2023](https://ethglobal.com/events/superhack) hackathon:
@@ -38,7 +40,7 @@ SEQUENCER_PRIVATE_KEY="Sequencer private key"
 BATCHER_PUBLIC_ADDRESS="Batcher public address"
 BATCHER_PRIVATE_KEY="Batcher private key"
 PROPOSER_PUBLIC_ADDRESS="proposer public address"
-PROPOSER_PRIVATE_KEY="Properser private key"
+PROPOSER_PRIVATE_KEY="Proposer private key"
 ```
 #### Make sure to define the funding requirements for each account::
 - Admin: 2 ETH
